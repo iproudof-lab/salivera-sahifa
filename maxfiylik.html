@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salivera — maxfiylik siyosati</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 0 auto; padding: 24px 16px; line-height: 1.6; color: #1f2328; background: #fff; }
+  h1, h2 { line-height: 1.3; }
+</style>
+</head>
+<body>
+<h1>Salivera ilovasining maxfiylik siyosati</h1>
+<p>Amal qilish sanasi: 2026-yil 4-dekabr.</p>
+
+<h2>1. Ilova haqida</h2>
+<p>Salivera — kichik ishlab chiqarish biznesining ichki hisob ilovasi. Ommaga tarqatilmaydi.</p>
+
+<h2>2. Qaysi ma'lumot qayerda saqlanadi</h2>
+<p>Ilovaga kiritilgan ma'lumotlar (mijozlarning ismi, telefoni va manzili, zakazlar, ishlab chiqarish, pul va ombor hisobi) telefondagi shifrlangan bazada saqlanadi. Ilova dasturchisining serveri yo'q.</p>
+
+<h2>3. Google hisobi ma'lumotlari</h2>
+<p>Foydalanuvchi o'zi xohlasa, Google Drive'ni ulaydi. Ilova faqat <code>drive.file</code> ruxsatini so'raydi: u o'zi yaratgan "Salivera zaxira" papkasi va undagi fayllarni ko'radi, Drive'dagi boshqa fayllarni ko'rmaydi.</p>
+<ul>
+  <li><strong>Email manzili</strong> qaysi hisob ulanganini ko'rsatish va zaxira boshqa hisobga yuklanib qolmasligini tekshirish uchun olinadi. U faqat telefonda saqlanadi.</li>
+  <li><strong>Zaxira fayllari</strong> yaratiladi, yuklanadi, ro'yxati o'qiladi, tiklash uchun yuklab olinadi va eskirganlari o'chiriladi.</li>
+</ul>
+
+<h2>4. Zaxira qanday himoyalangan</h2>
+<p>Zaxira ilova bazasining nusxasi bo'lib, Drive'ga yuklashdan oldin foydalanuvchining zaxira parolidan hosil qilingan kalit bilan shifrlanadi (AES-256). Parolning o'zi saqlanmaydi, kalit telefonning himoyalangan xotirasida turadi. Fayl nomidan ichidagi ma'lumot bilinmaydi.</p>
+
+<h2>5. Saqlash muddati</h2>
+<p>Oxirgi 30 kunning kunlik va oxirgi 12 oyning oylik zaxiralari saqlanadi. Qolganlari Drive savatiga o'tkaziladi va Google tartibiga ko'ra o'chiriladi (hozir 30 kundan keyin).</p>
+
+<h2>6. Boshqalarga berish</h2>
+<p>Ma'lumot sotilmaydi va uchinchi shaxslarga berilmaydi. Ilovada reklama va foydalanuvchini kuzatuvchi tahlil vositalari yo'q. Zaxira faqat foydalanuvchining o'z Google Drive'iga yuboriladi. Foydalanuvchi hisobotni o'zi eksport qilib kimgadir yuborsa, bu uning o'z ixtiyori bilan bo'ladi.</p>
+<p>Google API'laridan olingan ma'lumotdan foydalanish <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a> talablariga, shu jumladan cheklangan foydalanish (Limited Use) talablariga mos keladi.</p>
+
+<h2>7. Ruxsatni bekor qilish va o'chirish</h2>
+<ul>
+  <li>Ilovada: "Zaxira nusxa" → "Google hisobini uzish".</li>
+  <li>Google hisobida: <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+  <li>Zaxiralarni o'chirish: Drive'dagi "Salivera zaxira" papkasini o'chiring.</li>
+  <li>Telefondagi ma'lumotni o'chirish: ilovani o'chiring.</li>
+</ul>
+
+<h2>8. Aloqa</h2>
+<p>Savollar uchun: <a href="mailto:agrouskuna@gmail.com">agrouskuna@gmail.com</a></p>
+
+<h2>9. O'zgarishlar</h2>
+<p>Siyosat o'zgarsa, yangi matn shu sahifada sanasi bilan e'lon qilinadi.</p>
+
+<hr>
+<h2 id="english" lang="en">Privacy policy (English summary)</h2>
+<div lang="en">
+<p>Salivera is a private internal app. Business data (customer names, phone numbers, addresses, orders, finance, stock) is stored in an encrypted database on the phone. The developer runs no server.</p>
+<p>If the user connects Google Drive, the app requests only the <code>drive.file</code> scope, reads the account email (kept on the device) and manages only the backup files it created. Backups are encrypted (AES-256) with a key derived from the user's backup password before upload. Daily backups are kept for 30 days and monthly ones for 12 months.</p>
+<p>No data is sold or shared with third parties; there are no ads or analytics. Use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements. Access can be revoked in the app or at myaccount.google.com/permissions.</p>
+<p>Contact: agrouskuna@gmail.com</p>
+</div>
+</body>
+</html>
